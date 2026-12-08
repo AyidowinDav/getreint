@@ -1,0 +1,10 @@
+[14-Feb-2026 02:16:58] NOTICE: fpm is running, pid 1
+[14-Feb-2026 02:16:58] NOTICE: ready to handle connections
+[14-Feb-2026 02:17:00] WARNING: [pool www] child 42 said into stderr: "NOTICE: PHP message: PHP Warning:  Unknown: Failed to open stream: No such file or directory in Unknown on line 0"
+[14-Feb-2026 02:17:01] WARNING: [pool www] child 42 said into stderr: "NOTICE: PHP message: PHP Warning:  Unknown: Cannot find save handler 'session.auto_start' in Unknown on line 0"
+[14-Feb-2026 02:17:02] ERROR: [pool www] child 42 exited on signal 11 (SIGSEGV - core dumped) after 1.234567 seconds from start
+[14-Feb-2026 02:17:02] NOTICE: [pool www] child 43 started
+[14-Feb-2026 02:17:03] WARNING: [pool www] child 43 said into stderr: "NOTICE: PHP message: PHP Warning:  Unknown: Cannot find save handler 'session.auto_start' in Unknown on line 0"
+[14-Feb-2026 02:17:04] NOTICE: [pool www] child 44 started
+[14-Feb-2026 02:17:04] NOTICE: [pool www] child 44 said into stderr: "NOTICE: PHP message: PHP Warning:  Unknown: Cannot find save handler 'session.auto_start' in Unknown on line 0"
+[14-Feb-2026 02:17:05] NOTICE: [pool www] child 45 started
